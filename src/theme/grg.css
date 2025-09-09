@@ -1,0 +1,55 @@
+:root {
+  /* Paleta institucional */
+  --grg-azul-institucion: #192854;  /* Azul profundo */
+  --grg-azul-pabellon:    #4993cc;  /* Azul medio */
+  --grg-azul-cielo:       #24b2e3;  /* Acento */
+  --grg-azul-digital:     #88c0d5;  /* Suave */
+  --grg-blanco:           #ffffff;
+  --grg-texto:            #0f172a;  /* slate-900 */
+  --grg-muted:            #64748b;  /* slate-500 */
+
+  --grg-radius-xl: 20px;
+  --grg-shadow-lg: 0 20px 45px rgba(25,40,84,.15);
+  --grg-shadow-md: 0 10px 24px rgba(25,40,84,.12);
+  --grg-shadow-sm: 0 6px 14px rgba(25,40,84,.10);
+
+  --grg-grad-hero: linear-gradient(135deg, #192854 0%, #4993cc 60%, #24b2e3 100%);
+  --grg-grad-card: linear-gradient(180deg, rgba(255,255,255,.92), rgba(255,255,255,.88));
+}
+
+html, body {
+  background: var(--grg-blanco);
+  color: var(--grg-texto);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.grg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: .85rem 1rem;
+  border: none;
+  cursor: pointer;
+  transition: transform .15s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.grg-btn-primary {
+  background: var(--grg-azul-institucion);
+  color: var(--grg-blanco);
+  box-shadow: var(--grg-shadow-sm);
+}
+.grg-btn-primary:hover { transform: translateY(-1px); box-shadow: var(--grg-shadow-md); }
+.grg-btn-primary:active { transform: translateY(0); box-shadow: var(--grg-shadow-sm); }
+
+.grg-link {
+  color: var(--grg-azul-pabellon);
+  font-weight: 600;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+.grg-link:hover { text-decoration: underline; }

@@ -1,0 +1,22 @@
+/* src/styles/docx-preview.css */
+/* Estilos mínimos para que docx-preview se vea prolijo */
+.docx-wrapper {
+  width: 100%;
+  background: #f8fafc;
+  padding: 12px;
+  overflow: auto;
+}
+
+.docx-wrapper > section.docx {
+  margin: 12px auto;
+  background: #fff;
+  max-width: 900px;
+  box-shadow: 0 6px 24px rgba(25,40,84,.12);
+  border-radius: 10px;
+  padding: 32px 40px;
+}
+
+.docx p { margin: 0 0 8px; line-height: 1.4; color: #0f172a; }
+.docx h1, .docx h2, .docx h3 { color: #0f172a; margin: 16px 0 8px; }
+.docx table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+.docx table td, .docx table th { border: 1px solid #e5e7eb; padding: 6px 8px; }
